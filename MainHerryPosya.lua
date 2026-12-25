@@ -1,1 +1,2 @@
-gg.toast("Script Ended\nContact Owner For More Information\nDC: herry_escobarr")
+gg.toast("Herry-Script Ended Contact Owner For More Information 
+discord: herry_escobarr")
